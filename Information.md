@@ -2,8 +2,10 @@
 
 ## Example of all features:
 
-`Savecore.AddFlag("ignore:000002");
-string file = @"C:\Users\besta\Desktop\test.save";
-Savecore.CreateSave(file);
-Savecore.AddValueToSave(file, "value", "Test Value", SaveCore.ValueType.String);
-Console.WriteLine(Savecore.ReadValueFromSave(file, "value", SaveCore.ValueType.String));`
+Adding Flag: `Savecore.AddFlag("ignore:000002");`
+
+Creating .save file: `Savecore.CreateSave(@"C:\Users\_USERNAME_\Desktop\test.save");`
+
+Adding value to .save file: `Savecore.AddValueToSave(@"C:\Users\_USERNAME_\Desktop\test.save", "value", "Test Value", SaveCore.ValueType.String);`
+
+Reading value from .save file: `string value = Savecore.ReadValueFromSave(@"C:\Users\_USERNAME_\Desktop\test.save", "value", SaveCore.ValueType.String)`
